@@ -1,5 +1,50 @@
 [
   {
+    "id": "f94ef212918b9c9b16c2",
+    "source": "MIT Technology Review AI",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+    "published": "2026-12-14T10:00:00+00:00",
+    "fetched_at": "2026-12-14T15:26:49+00:00"
+  },
+  {
+    "id": "7cb33399154e30bc3fbd",
+    "source": "TechCrunch AI",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "published": "2026-12-13T21:51:05+00:00",
+    "fetched_at": "2026-12-14T15:26:49+00:00"
+  },
+  {
+    "id": "dd0151ddfe3ba68c1c12",
+    "source": "TechCrunch AI",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "published": "2026-12-13T19:33:17+00:00",
+    "fetched_at": "2026-12-14T15:26:49+00:00"
+  },
+  {
+    "id": "37c67c773b6302ac6070",
+    "source": "TechCrunch AI",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "published": "2026-12-13T16:00:00+00:00",
+    "fetched_at": "2026-12-14T15:26:49+00:00"
+  },
+  {
+    "id": "e08bf52b9a810dc1269a",
+    "source": "TechCrunch AI",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "published": "2026-12-13T15:00:00+00:00",
+    "fetched_at": "2026-12-14T15:26:49+00:00"
+  },
+  {
     "id": "9cd8c51461bd54538c98",
     "source": "TechCrunch AI",
     "title": "Google may have paused its work with data labeling startup Mercor",
