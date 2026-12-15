@@ -1,5 +1,176 @@
 [
   {
+    "id": "857bd1c85d054310fd59",
+    "source": "TechCrunch AI",
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "published": "2026-12-15T19:48:51+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "00ac24a0ce88998cb2bf",
+    "source": "Hugging Face Blog",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "summary": "",
+    "published": "2026-12-15T18:00:53+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "7aaba74e184178acbf61",
+    "source": "Hugging Face Blog",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "summary": "",
+    "published": "2026-12-15T15:47:52+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "6a2620cc7e30205c2b55",
+    "source": "Hugging Face Blog",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "summary": "",
+    "published": "2026-12-15T15:13:08+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "8f7a50d784d82c5471b5",
+    "source": "TechCrunch AI",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "published": "2026-12-15T15:11:14+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "7cb3ba0efe69ec503391",
+    "source": "TechCrunch AI",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "published": "2026-12-15T14:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "0dbdb68ae61eecdb8a9c",
+    "source": "TechCrunch AI",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "published": "2026-12-15T12:41:58+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "22260f15777f024a33c5",
+    "source": "TechCrunch AI",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "published": "2026-12-15T12:24:20+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "4ec9b48ca84138bb6708",
+    "source": "TechCrunch AI",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+    "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "published": "2026-12-15T12:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "b8ce1d4303be0f87281f",
+    "source": "MIT Technology Review AI",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+    "published": "2026-12-15T08:24:23+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "608abf5011217224a000",
+    "source": "TechCrunch AI",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "published": "2026-12-15T00:46:47+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "143e15de346d9d61b035",
+    "source": "Hugging Face Blog",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "summary": "",
+    "published": "2026-12-15T00:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "2ac77fb44458ab5e2c6d",
+    "source": "Hugging Face Blog",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "summary": "",
+    "published": "2026-12-15T00:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "45c50dad549ce6cfe6e7",
+    "source": "TechCrunch AI",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "published": "2026-12-14T20:41:52+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "e4367610cf44f4e150d8",
+    "source": "TechCrunch AI",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "published": "2026-12-14T19:38:11+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "23ad7237f5d921288c13",
+    "source": "TechCrunch AI",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "published": "2026-12-14T19:32:28+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "849ee5c96c4d6f300199",
+    "source": "MIT Technology Review AI",
+    "title": "We might be easier to clone than we think",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+    "published": "2026-12-14T18:07:49+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "f6dad4448fc4f3193481",
+    "source": "TechCrunch AI",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "published": "2026-12-14T17:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
+    "id": "c663b4686736daa801fa",
+    "source": "TechCrunch AI",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "published": "2026-12-14T17:00:00+00:00",
+    "fetched_at": "2026-12-15T20:07:54+00:00"
+  },
+  {
     "id": "f94ef212918b9c9b16c2",
     "source": "MIT Technology Review AI",
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -21976,6 +22147,60 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "d3f9d5c98d362568916a",
+    "source": "OpenAI News",
+    "title": "The judgement bubble Intelligence Age Dec 15, 2026",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
+  },
+  {
+    "id": "0d1bd11d380bc3e86b9d",
+    "source": "OpenAI News",
+    "title": "Dynamic Weird Machine Programming Research Dec 15, 2026",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
+  },
+  {
+    "id": "9f7a552997008f86c9b2",
+    "source": "OpenAI News",
+    "title": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
+  },
+  {
+    "id": "e29ddc6e61ebe0df75ee",
+    "source": "OpenAI News",
+    "title": "Meet Skydive Product Dec 14, 2026",
+    "url": "https://openai.com/index/meet-skydive",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
+  },
+  {
+    "id": "c78f5a13a40da0e4b444",
+    "source": "OpenAI News",
+    "title": "Preserving human understanding in the age of superintelligence Company Dec 14, 2026",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
+  },
+  {
+    "id": "07351af184142777f47f",
+    "source": "Anthropic News",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-15T20:07:53+00:00"
   },
   {
     "id": "da37a61b07ea681d88f2",
