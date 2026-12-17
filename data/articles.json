@@ -1,5 +1,149 @@
 [
   {
+    "id": "fd26aed7b57b01bd53df",
+    "source": "TechCrunch AI",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "published": "2026-12-17T04:53:24+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "7579de608e577a885988",
+    "source": "TechCrunch AI",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "published": "2026-12-17T01:09:22+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "55613fd4a8655da8896e",
+    "source": "TechCrunch AI",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "published": "2026-12-17T00:21:58+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "13b0da98e5039a7d97e3",
+    "source": "TechCrunch AI",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "published": "2026-12-16T22:01:11+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "08b5fe1cefe16c14a527",
+    "source": "TechCrunch AI",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "published": "2026-12-16T20:48:54+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "0775b3b8465cbc2fdc04",
+    "source": "TechCrunch AI",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "published": "2026-12-16T20:40:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "ccbdd5d5371e501a63d3",
+    "source": "TechCrunch AI",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "published": "2026-12-16T20:38:07+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "f01cac19af4ca4f08dd4",
+    "source": "TechCrunch AI",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "published": "2026-12-16T19:13:34+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "9a2605c89e11d07904f0",
+    "source": "TechCrunch AI",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "published": "2026-12-16T18:00:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "b2ffe873bed766383bfa",
+    "source": "TechCrunch AI",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "published": "2026-12-16T17:39:53+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "1c11a21568e29ba81aa8",
+    "source": "TechCrunch AI",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "published": "2026-12-16T15:54:58+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "dc11f344802ea4f78809",
+    "source": "TechCrunch AI",
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement",
+    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+    "published": "2026-12-16T15:34:04+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "45222ac27b8773fabe18",
+    "source": "MIT Technology Review AI",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+    "published": "2026-12-16T14:00:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "eefc248c30e7d2f650f7",
+    "source": "MIT Technology Review AI",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+    "published": "2026-12-16T13:30:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "bd1efffae7fd44a4578d",
+    "source": "MIT Technology Review AI",
+    "title": "Making data security an advantage in the AI era",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+    "published": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "4483a138fd3d7af92e9a",
+    "source": "Hugging Face Blog",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "summary": "",
+    "published": "2026-12-16T12:20:44+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
     "id": "3f41d7fdfaa7afe66e74",
     "source": "TechCrunch AI",
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -7,6 +151,15 @@
     "summary": "Muse app will be available only on iOS in India at launch",
     "published": "2026-12-16T03:42:00+00:00",
     "fetched_at": "2026-12-16T12:11:32+00:00"
+  },
+  {
+    "id": "253e003da51500f8b727",
+    "source": "Hugging Face Blog",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "summary": "",
+    "published": "2026-12-16T00:00:00+00:00",
+    "fetched_at": "2026-12-17T07:00:05+00:00"
   },
   {
     "id": "7cf6b271a49d2e3f4591",
@@ -22201,6 +22354,24 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "e63da24c047d278a2a43",
+    "source": "Google Research Blog",
+    "title": "December 16, 2026 Building planetary resilience against disease outbreaks Earth AI · General Science · Machine Intelligence",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-17T07:00:04+00:00"
+  },
+  {
+    "id": "3a4c05df5ff79116135c",
+    "source": "Anthropic News",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-17T07:00:03+00:00"
   },
   {
     "id": "16907c35090bc0ed8567",
