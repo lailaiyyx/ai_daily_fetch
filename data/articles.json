@@ -1,5 +1,149 @@
 [
   {
+    "id": "c10190ac4f3eed9cd13b",
+    "source": "Hugging Face Blog",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary": "",
+    "published": "2026-12-18T05:00:13+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "11fb32742d66d5c8152b",
+    "source": "TechCrunch AI",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "published": "2026-12-18T01:32:25+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "e0aab7240ff7b58393bf",
+    "source": "TechCrunch AI",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "published": "2026-12-18T01:02:00+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "82585ac483ab819d8731",
+    "source": "TechCrunch AI",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "published": "2026-12-17T22:16:36+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "a50eb445d85c3c4a2a66",
+    "source": "TechCrunch AI",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "published": "2026-12-17T20:58:38+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "71979535b3635ea577dc",
+    "source": "TechCrunch AI",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "published": "2026-12-17T20:52:29+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "b5adfd34880338f96981",
+    "source": "TechCrunch AI",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "published": "2026-12-17T19:55:41+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "2c309d1f516f68e6021b",
+    "source": "TechCrunch AI",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+    "published": "2026-12-17T19:30:32+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "8d9f827cdcaed561c5ef",
+    "source": "Hugging Face Blog",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "summary": "",
+    "published": "2026-12-17T19:24:18+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "3fa2bdbdc39034399b47",
+    "source": "TechCrunch AI",
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "published": "2026-12-17T18:29:37+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "86527ae193e2605b01b2",
+    "source": "TechCrunch AI",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "published": "2026-12-17T18:09:35+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "a0d4bf985e72bb29d1d6",
+    "source": "TechCrunch AI",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "published": "2026-12-17T18:00:31+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "74a883186f0793317e6c",
+    "source": "TechCrunch AI",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+    "summary": "Claude can also now live translate a conversation with another person",
+    "published": "2026-12-17T18:00:08+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "d2e9d0c5cc7bb4436628",
+    "source": "Hugging Face Blog",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "summary": "",
+    "published": "2026-12-17T17:52:43+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "8acdbfba880ff81797a5",
+    "source": "TechCrunch AI",
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "published": "2026-12-17T17:42:57+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "c9a16630f73d03ac5805",
+    "source": "MIT Technology Review AI",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "published": "2026-12-17T09:40:09+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
     "id": "fd26aed7b57b01bd53df",
     "source": "TechCrunch AI",
     "title": "How Higgsfield built a fast-growing business around AI video",
@@ -25,6 +169,24 @@
     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
     "published": "2026-12-17T00:21:58+00:00",
     "fetched_at": "2026-12-17T07:00:05+00:00"
+  },
+  {
+    "id": "43f62c60a3bff58d176c",
+    "source": "Hugging Face Blog",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "summary": "",
+    "published": "2026-12-17T00:00:00+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "fe23f7137eec08d9c0fb",
+    "source": "Hugging Face Blog",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "summary": "",
+    "published": "2026-12-17T00:00:00+00:00",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
   },
   {
     "id": "13b0da98e5039a7d97e3",
@@ -22354,6 +22516,15 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "e31c1491a6cd72faccb1",
+    "source": "Google Research Blog",
+    "title": "December 15, 2026 Google Research 2026: Asking bold questions, accelerating breakthroughs Algorithms & Theory · Generative AI · Machine Intelligence · Year in Review",
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-18T06:23:51+00:00"
   },
   {
     "id": "e63da24c047d278a2a43",
