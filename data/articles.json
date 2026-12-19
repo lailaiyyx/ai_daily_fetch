@@ -1,5 +1,41 @@
 [
   {
+    "id": "47a04384ddcb7c814609",
+    "source": "TechCrunch AI",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "published": "2026-12-18T23:43:27+00:00",
+    "fetched_at": "2026-12-19T06:00:58+00:00"
+  },
+  {
+    "id": "a2f106f9b6a4fa13eb4a",
+    "source": "TechCrunch AI",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "published": "2026-12-18T22:19:44+00:00",
+    "fetched_at": "2026-12-19T06:00:58+00:00"
+  },
+  {
+    "id": "f682ce70d7ab34bb8c49",
+    "source": "TechCrunch AI",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "published": "2026-12-18T20:48:26+00:00",
+    "fetched_at": "2026-12-19T06:00:58+00:00"
+  },
+  {
+    "id": "ee0eea64147a155c3c1a",
+    "source": "TechCrunch AI",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "published": "2026-12-18T16:00:00+00:00",
+    "fetched_at": "2026-12-19T06:00:58+00:00"
+  },
+  {
     "id": "c10190ac4f3eed9cd13b",
     "source": "Hugging Face Blog",
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -25,6 +61,15 @@
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
     "published": "2026-12-18T01:02:00+00:00",
     "fetched_at": "2026-12-18T06:23:51+00:00"
+  },
+  {
+    "id": "e9d35a586e3e0254c512",
+    "source": "Hugging Face Blog",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "summary": "",
+    "published": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-19T06:00:58+00:00"
   },
   {
     "id": "82585ac483ab819d8731",
@@ -22516,6 +22561,51 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "0ba5ba56934a11005b7a",
+    "source": "OpenAI News",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-19T06:00:55+00:00"
+  },
+  {
+    "id": "cf4cdb6d4b8d0a1dff4f",
+    "source": "OpenAI News",
+    "title": "How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-19T06:00:55+00:00"
+  },
+  {
+    "id": "318eaabb3701cf0dcf7f",
+    "source": "OpenAI News",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-19T06:00:55+00:00"
+  },
+  {
+    "id": "24c84f0bc88820a582e5",
+    "source": "OpenAI News",
+    "title": "Market beyond your means Product Dec 18, 2026",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-19T06:00:55+00:00"
+  },
+  {
+    "id": "1186110a2ece8d17b96c",
+    "source": "Anthropic News",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-19T06:00:55+00:00"
   },
   {
     "id": "e31c1491a6cd72faccb1",
