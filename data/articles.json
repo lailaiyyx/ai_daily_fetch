@@ -1,5 +1,131 @@
 [
   {
+    "id": "c98e8238cc486bf1ea63",
+    "source": "TechCrunch AI",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "published": "2026-12-21T21:55:48+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "6c7c9c8b0d13274af83f",
+    "source": "TechCrunch AI",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "published": "2026-12-21T21:35:40+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "fbdaf0630b253bc3592d",
+    "source": "TechCrunch AI",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "published": "2026-12-21T20:14:47+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "4a52283662c6ba1f3b61",
+    "source": "TechCrunch AI",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+    "summary": "Pricing will remain the same for both models.",
+    "published": "2026-12-21T19:30:00+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "d05363541d9f5361058f",
+    "source": "MIT Technology Review AI",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+    "published": "2026-12-21T19:26:41+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "3c7bb803f1e79c451836",
+    "source": "TechCrunch AI",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "published": "2026-12-21T18:13:37+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "a35b808d942dd63e0492",
+    "source": "Hugging Face Blog",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "summary": "",
+    "published": "2026-12-21T18:12:39+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "51a43d4a33439184691d",
+    "source": "TechCrunch AI",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "published": "2026-12-21T18:05:35+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "0d8fcf21e88be371e1bb",
+    "source": "TechCrunch AI",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "published": "2026-12-21T17:42:29+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "163bbd9d4b525445611b",
+    "source": "Hugging Face Blog",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "summary": "",
+    "published": "2026-12-21T17:08:49+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "a52e0a27f7122cc53bf3",
+    "source": "TechCrunch AI",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "published": "2026-12-21T17:00:00+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "9b0d6b55cc2fd75687bf",
+    "source": "TechCrunch AI",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "published": "2026-12-21T16:42:11+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "cc291daeedc77c5abcf0",
+    "source": "TechCrunch AI",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "published": "2026-12-21T14:52:36+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
+    "id": "1c74c328ed6fa915cf45",
+    "source": "TechCrunch AI",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "published": "2026-12-21T14:34:10+00:00",
+    "fetched_at": "2026-12-22T07:26:46+00:00"
+  },
+  {
     "id": "84df28711d4cf492307c",
     "source": "TechCrunch AI",
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -22624,6 +22750,51 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "c9505c2a012db9cf1b64",
+    "source": "OpenAI News",
+    "title": "Introducing OpenAI Voyager Release Dec 21, 2026",
+    "url": "https://openai.com/index/voyager",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-22T07:26:45+00:00"
+  },
+  {
+    "id": "d471fcab55e7a4b7877a",
+    "source": "OpenAI News",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-22T07:26:45+00:00"
+  },
+  {
+    "id": "8e7361f39fb120e69479",
+    "source": "OpenAI News",
+    "title": "Introducing GPT-6.2 Cyber Product Dec 21, 2026",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-22T07:26:45+00:00"
+  },
+  {
+    "id": "0b181f17eb4469d3b7e2",
+    "source": "Anthropic News",
+    "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-22T07:26:45+00:00"
+  },
+  {
+    "id": "146a0b5b05edb4295b94",
+    "source": "Anthropic News",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-22T07:26:45+00:00"
   },
   {
     "id": "0ba5ba56934a11005b7a",
