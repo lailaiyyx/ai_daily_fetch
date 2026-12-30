@@ -1,5 +1,50 @@
 [
   {
+    "id": "e63e9aa38cfbbc47ca2e",
+    "source": "TechCrunch AI",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "published": "2026-12-30T00:02:26+00:00",
+    "fetched_at": "2026-12-30T07:46:10+00:00"
+  },
+  {
+    "id": "c10502668689822de076",
+    "source": "TechCrunch AI",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "published": "2026-12-29T23:23:56+00:00",
+    "fetched_at": "2026-12-30T07:46:10+00:00"
+  },
+  {
+    "id": "71a0bb102e1dde9b1a63",
+    "source": "TechCrunch AI",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "published": "2026-12-29T20:15:00+00:00",
+    "fetched_at": "2026-12-30T07:46:10+00:00"
+  },
+  {
+    "id": "292771e8d0fbaddc8f42",
+    "source": "TechCrunch AI",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "published": "2026-12-29T16:05:00+00:00",
+    "fetched_at": "2026-12-30T07:46:10+00:00"
+  },
+  {
+    "id": "29b66f1c84080db79168",
+    "source": "TechCrunch AI",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "published": "2026-12-29T15:45:00+00:00",
+    "fetched_at": "2026-12-30T07:46:10+00:00"
+  },
+  {
     "id": "7838c9d9431bdf618638",
     "source": "TechCrunch AI",
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
